@@ -1,6 +1,6 @@
 [tools]
 actionlint = "1.7"
-"github:editorconfig-checker/editorconfig-checker" = "4.0.2"
+"github:editorconfig-checker/editorconfig-checker" = "4.1.0"
 hk = "2"
 "npm:markdownlint-cli2" = "0.24"
 prek = "0.6.1"
